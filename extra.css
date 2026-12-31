@@ -1,0 +1,34 @@
+/* ribbons on headings and photo frames */
+h1::before, h2::before {content:"";display:block;width:4rem;height:2.8rem;margin-bottom:.8rem;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 70' fill='%23B3121F'%3E%3Cpath d='M46 28C30 2 4 4 6 24s26 18 40 8zM54 28C70 2 96 4 94 24s-26 18-40 8zM45 34L24 66l12-3 5 7 12-34zM55 34l21 32-12-3-5 7-12-34z'/%3E%3Crect x='42' y='22' width='16' height='17' rx='6' fill='%23860D17'/%3E%3C/svg%3E") center/contain no-repeat}
+h1::before {margin-inline:auto;width:5.5rem;height:3.85rem}
+.frame {position:relative}
+.frame::before {content:"";position:absolute;top:-.8rem;left:50%;translate:-50% 0;z-index:1;width:3rem;height:2.1rem;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 70' fill='%23B3121F'%3E%3Cpath d='M46 28C30 2 4 4 6 24s26 18 40 8zM54 28C70 2 96 4 94 24s-26 18-40 8zM45 34L24 66l12-3 5 7 12-34zM55 34l21 32-12-3-5 7-12-34z'/%3E%3Crect x='42' y='22' width='16' height='17' rx='6' fill='%23860D17'/%3E%3C/svg%3E") center/contain no-repeat}
+.gallery {padding-top:.8rem}
+
+/* reasons box */
+.reasons {text-align:center}
+.reasons h2::before {margin-inline:auto}
+.reasons p {font:300 italic 1.6rem/1.5 var(--serif);min-height:5rem;margin:1.5rem 0;color:var(--deep)}
+
+/* tap hearts */
+.heart {position:fixed;pointer-events:none;color:var(--deep);font-size:1.4rem;z-index:5;animation:rise 1.4s ease-out forwards}
+@keyframes rise {to {transform:translateY(-70px);opacity:0}}
+@media (prefers-reduced-motion:reduce) {.heart {display:none}}
+.edge {
+  position: fixed; top: 0; bottom: 0; width: 34px;
+  pointer-events: none; z-index: 1; opacity: .7;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='34' height='120' fill='none' stroke='%23B3121F'%3E%3Cpath d='M17 0C38 30-4 90 17 120' stroke-width='7'/%3E%3Cpath d='M17 0C-4 30 38 90 17 120' stroke-width='2'/%3E%3C/svg%3E") repeat-y;
+}
+.edge.left { left: 0; }
+.edge.right { right: 0; }
+@media (max-width: 600px) { .edge { width: 16px; background-size: 16px; } }
+
+.float {
+  position: fixed; bottom: -2rem; pointer-events: none;
+  color: var(--deep); opacity: .45; z-index: 1;
+  animation: floatUp 9s linear forwards;
+}
+@keyframes floatUp { to { transform: translateY(-110vh) rotate(25deg); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .float { display: none; } }
+.wishes { display: none; }
+details { display: none; }

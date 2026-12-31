@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our 2027</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500&family=Plus+Jakarta+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="extra.css">
+</head>
+<body>
+<main>
+<section class="hero">
+  <h1 id="headline"></h1>
+  <div class="count" id="count" role="timer" aria-label="Time until 2027"></div>
+  <p class="happy" id="happy" hidden>Happy New Year, my love.</p>
+  <a class="btn" href="#frames">Look back with me</a>
+</section>
+
+<section id="frames">
+  <h2>Our year in frames</h2>
+  <p class="sub">Tap a photo to read the whole story.</p>
+  <div class="gallery" id="gallery"></div>
+</section>
+
+<section>
+  <h2>Open when…</h2>
+  <p class="sub">Little notes for whichever day you’re having.</p>
+  <div class="notes" id="notes"></div>
+</section>
+
+<section class="letter">
+  <h2>A letter for 2027</h2>
+  <div id="letter"></div>
+  <div class="wishes">
+    <h3>3 things I want for us</h3>
+    <p>Tap the ones you want too.</p>
+    <ul id="wishes" style="list-style:none"></ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p id="sign"></p>
+  <details>
+    <summary>Preview local photos</summary>
+    <p>Pick images in gallery order. They stay on this device and vanish on reload.</p>
+    <input type="file" id="picker" accept="image/*" multiple aria-label="Choose preview photos">
+  </details>
+</footer>
+
+<button id="music" aria-pressed="false" hidden>Play music</button>
+<audio id="audio" loop preload="metadata"></audio>
+
+<dialog id="box" aria-labelledby="bTitle">
+  <button class="close" autofocus>Close</button>
+  <div class="pic" id="bPic"></div>
+  <p id="bMeta"></p><h3 id="bTitle"></h3><p id="bNote"></p>
+</dialog>
+
+<script src="script.js"></script>
+<script src="extra.js"></script>
+</body>
+</html>
